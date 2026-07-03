@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="สรุปอ่านง่ายสำหรับวิชา POL3179 การเมืองในอเมริกา">
+    <title>POL3179 | สรุปการเมืองในอเมริกา</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a class="brand" href="#top" aria-label="กลับด้านบน">
+          <span class="brand-mark">R</span>
+          <span>RAM Special 2569</span>
+        </a>
+        <div class="nav-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="สลับโหมดสี" title="สลับโหมดสี">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <button class="icon-button" type="button" onclick="window.print()" aria-label="พิมพ์หรือบันทึก PDF" title="พิมพ์หรือบันทึก PDF">
+            <span aria-hidden="true">⎙</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">POL3179 · 01.06.2026</p>
+          <h1>การเมืองในอเมริกา</h1>
+          <p class="lead">
+            สรุปคาบแรกแบบอ่านต่อเนื่อง เน้นประเด็นสอบ แนวคิด American Experiment
+            รัฐธรรมนูญอเมริกา พรรคการเมือง และบริบทสำคัญที่อาจารย์ย้ำในห้องเรียน
+          </p>
+        </div>
+        <aside class="hero-panel" aria-label="ข้อมูลสรุป">
+          <div>
+            <span class="metric" id="paragraphCount">-</span>
+            <span class="metric-label">ย่อหน้า</span>
+          </div>
+          <div>
+            <span class="metric" id="warningCount">-</span>
+            <span class="metric-label">จุดสำคัญ</span>
+          </div>
+          <div>
+            <span class="metric" id="readTime">-</span>
+            <span class="metric-label">นาทีอ่าน</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="toolbar" aria-label="เครื่องมืออ่าน">
+        <label class="search-wrap">
+          <span class="sr-only">ค้นหาในสรุป</span>
+          <input id="searchInput" type="search" placeholder="ค้นหา เช่น American Experiment, Federalist, ข้อสอบ">
+        </label>
+        <div class="filter-group" role="group" aria-label="ตัวกรอง">
+          <button class="filter-button is-active" type="button" data-filter="all">ทั้งหมด</button>
+          <button class="filter-button" type="button" data-filter="warning">⚠️ สำคัญ</button>
+          <button class="filter-button" type="button" data-filter="exam">ข้อสอบ</button>
+        </div>
+      </section>
+
+      <section class="layout">
+        <aside class="sidebar" aria-label="สารบัญ">
+          <h2>สารบัญเร็ว</h2>
+          <ol id="toc"></ol>
+        </aside>
+
+        <article class="reader" aria-live="polite">
+          <div class="reader-head">
+            <p id="resultStatus">กำลังโหลดสรุป...</p>
+          </div>
+          <div id="summaryContent"></div>
+        </article>
+      </section>
+    </main>
+
+    <a class="back-top" href="#top" aria-label="กลับด้านบน">↑</a>
+
+    <script src="app.js"></script>
+  </body>
+</html>
